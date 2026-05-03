@@ -1,0 +1,4 @@
+.env
+.venv/
+nulltrace.db
+nulltrace.db.wal
